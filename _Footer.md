@@ -1,0 +1,1 @@
+[Website](https://lojocats.github.io/Mailer-releases/) · [Download](https://github.com/Lojocats/Mailer-releases/releases/latest) · [Privacy](https://lojocats.github.io/Mailer-releases/privacy.html) · [Issues](https://github.com/Lojocats/Mailer-releases/issues)
