@@ -84,6 +84,8 @@ With other providers, Mailer syncs calendars over CalDAV and contacts over CardD
 
 Calendar reminders appear even when the calendar is closed. Set them in Settings, under Notifications.
 
+On Android, reminders arrive even when Mailer is closed, for the next 90 days from the last time you opened it. Allow On-time reminders in Settings, under Notifications, or Android may show them up to an hour late.
+
 ## Signatures and templates
 
 Create one or more signatures in Settings, under Compose.
@@ -104,13 +106,23 @@ The tray icon has a menu to open Mailer, write a new message or sync now.
 
 Settings, under Advanced, lets you export your accounts (with their passwords) and, if you choose, your settings and rules to a single file protected by a passphrase. Import it on another computer to be ready in a minute.
 
-The file never holds your messages, contacts or events: they download again after the import.
+It can also carry your templates, categories and quick steps, and your contacts saved only in Mailer if you tick them. Choose what to bring in when you import it.
+
+The file never holds your messages or events, nor contacts synced from your provider: they download again after the import.
 
 ## S/MIME: signed and encrypted mail
 
 S/MIME lets people sign mail (to prove who sent it) or encrypt it with a certificate. A signed message shows a badge in the reader, such as “Signed and verified” or “Signature invalid”.
 
 To read encrypted mail, import your certificate (a .p12 or .pfx file) in Settings, under Accounts, in S/MIME certificates. Its private key stays in your system’s keychain, never in the mail database or in a backup.
+
+When writing, use Sign to sign the message and Encrypt to encrypt it. Encryption needs each recipient’s certificate, which Mailer collects from signed mail they sent you, or that you import on their page in People.
+
+## Updates
+
+Mailer updates itself: it checks when it starts and every few hours, downloads the new version and offers to restart to install it. On Android, it opens the system installer. Settings, under About, shows your version, lets you check now and lists what changed.
+
+Choose the update channel there too: Stable gets tested versions, Beta gets new versions earlier but may have more bugs. Going back to Stable never installs an older version: you get the next stable one when it is newer than yours.
 
 ---
 
@@ -180,11 +192,11 @@ Dans la fenêtre de rédaction, Envoi différé planifie un message à l’heure
 
 Annuler l’envoi garde un message quelques secondes après un clic sur Envoyer, pour que vous puissiez encore l’annuler. Réglez le délai dans les paramètres, sous Rédaction.
 
-## Règles et étapes rapides
+## Règles et actions rapides
 
-Les règles trient, marquent ou déplacent le nouveau courrier à votre place. Créez-les dans les paramètres, sous Règles et étapes rapides.
+Les règles trient, marquent ou déplacent le nouveau courrier à votre place. Créez-les dans les paramètres, sous Règles et actions rapides.
 
-Une étape rapide exécute plusieurs actions en un clic, depuis la barre d’outils, la palette de commandes ou un raccourci de votre choix.
+Une action rapide exécute plusieurs actions en un clic, depuis la barre d’outils, la palette de commandes ou un raccourci de votre choix.
 
 ## Catégories
 
@@ -201,6 +213,8 @@ Avec un compte Google, la connexion avec Google synchronise votre agenda et vos 
 Avec les autres fournisseurs, Mailer synchronise les calendriers en CalDAV et les contacts en CardDAV. Sur la page du compte, remplissez les blocs Calendriers et Contacts (l’adresse peut souvent rester vide : Mailer la recherche) puis cliquez sur Enregistrer, puis sur Synchroniser maintenant.
 
 Les rappels d’événements s’affichent même quand le calendrier est fermé. Réglez-les dans les paramètres, sous Notifications.
+
+Sur Android, les rappels arrivent même quand Mailer est fermé, pour les 90 jours qui suivent sa dernière ouverture. Autorisez les Rappels à l’heure dans les paramètres, sous Notifications, sinon Android peut les afficher jusqu’à une heure en retard.
 
 ## Signatures et modèles
 
@@ -222,10 +236,20 @@ L’icône de la zone de notification a un menu pour ouvrir Mailer, écrire un n
 
 Dans les paramètres, sous Avancé, vous pouvez exporter vos comptes (avec leurs mots de passe) et, si vous le souhaitez, vos paramètres et vos règles dans un seul fichier protégé par une phrase secrète. Importez-le sur un autre ordinateur pour être prêt en une minute.
 
-Le fichier ne contient jamais vos messages, vos contacts ni vos événements : ils sont téléchargés de nouveau après l’importation.
+Il peut aussi contenir vos modèles, vos catégories et vos actions rapides, ainsi que les contacts enregistrés uniquement dans Mailer si vous les cochez. Choisissez ce que vous reprenez au moment de l’importation.
+
+Le fichier ne contient jamais vos messages ni vos événements, ni les contacts synchronisés avec votre fournisseur : ils sont téléchargés de nouveau après l’importation.
 
 ## S/MIME : courrier signé et chiffré
 
 S/MIME permet de signer un message (pour prouver son expéditeur) ou de le chiffrer avec un certificat. Un message signé affiche un badge dans le volet de lecture, par exemple « Signé et vérifié » ou « Signature non valide ».
 
 Pour lire du courrier chiffré, importez votre certificat (un fichier .p12 ou .pfx) dans les paramètres, sous Comptes, dans Certificats S/MIME. Sa clé privée reste dans le trousseau de votre système, jamais dans la base de données du courrier ni dans une sauvegarde.
+
+Lors de la rédaction, utilisez Signer pour signer le message et Chiffrer pour le chiffrer. Le chiffrement nécessite le certificat de chaque destinataire, que Mailer récupère dans le courrier signé qu’il vous a envoyé, ou que vous importez sur leur fiche dans Personnes.
+
+## Mises à jour
+
+Mailer se met à jour tout seul : il vérifie au démarrage et toutes les quelques heures, télécharge la nouvelle version et propose de redémarrer pour l’installer. Sur Android, il ouvre l’installateur du système. Dans les paramètres, sous À propos, vous voyez votre version, vous pouvez vérifier tout de suite et lire les nouveautés.
+
+Choisissez-y aussi le canal de mise à jour : Stable reçoit les versions testées, Bêta reçoit les nouvelles versions plus tôt mais peut contenir plus de bugs. Revenir à Stable n’installe jamais une version plus ancienne : vous recevez la prochaine version stable dès qu’elle est plus récente que la vôtre.
